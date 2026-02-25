@@ -1,0 +1,124 @@
+#cabecalho{
+    position: absolute;
+    background-color: salmon;
+    width: 1860px;
+    height: 400px;
+    margin-left: 20px;
+    margin-top: 0px;
+    z-index: 1;
+}
+
+.pesquisa{
+    position: absolute;
+    z-index: 2;
+    width: 300px;
+    height: 30px;
+    left: 790px;
+    border: 0px solid;
+    top: 185px;
+}
+
+.botaoPesquisar{
+    position: absolute;
+    width: 30px;
+    height: 32px;
+    left: 1094px;
+    top: 185px;
+    border: 0px solid;
+    background-color: grey;
+    z-index: 2;
+}
+
+.lupa{
+    position: absolute;
+    z-index: 3;
+    width: 30px;
+    height: 30px;
+    left: 1094px;
+    top: 185px;
+}
+
+#opcoesMenu button{
+    position: absolute;
+    z-index: 2;
+    width: 200px;
+    height: 30px;
+    border: 0px solid;
+    text-align: center;
+    color: white;
+}
+
+.opcao1{
+    left: 300px;
+    top: 450px;
+    background-color: rgb(85, 85, 85);
+}
+.opcao2{
+    left: 675px;
+    top: 450px;
+    background-color: rgb(85, 85, 85);
+}
+.opcao3{
+    right: 675px;
+    top: 450px;
+    background-color: rgb(85, 85, 85);
+}
+.opcao4{
+    right: 300px;
+    top: 450px;
+    background-color: rgb(85, 85, 85);
+}
+
+#slot1{
+    position: absolute;
+    top: 525px;
+    /*left: 250px;*/
+    left: 500px;
+    width: 200px;
+    height: 200px;
+    background-color: salmon;
+}
+#slot2{
+    position: absolute;
+    top: 525px;
+    /*left: 500px;*/
+    left: 750px;
+    width: 200px;
+    height: 200px;
+    background-color: rgb(182, 182, 182);
+}
+#slot3{
+    position: absolute;
+    top: 525px;
+    /*left: 750px;*/
+    left: 1000px;
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+}
+#slot4{
+    position: absolute;
+    top: 750px;
+    /*left: 250px;*/
+    left: 500px;
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+}
+#slot5{
+    position: absolute;
+    top: 750px;
+    /*left: 500px;*/
+    left: 750px;
+    width: 450px;
+    height: 200px;
+    background-color: salmon;
+}
+#slot6{
+    position: absolute;
+    top: 525px;
+    left: 1250px;
+    width: 200px;
+    height: 425px;
+    background-color: rgb(182, 182, 182);
+}

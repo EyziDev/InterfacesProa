@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+#fundo{
+    position: relative;
+    width: 1720px;
+    height: 953px;
+    margin: auto;
+    box-sizing: border-box;
+    border: 5px solid black;
+    background-color: whitesmoke;
+}
+
+#elemento1{
+    position: relative;
+    width: 1710px;
+    height: 200px;
+    background-color: aquamarine;
+    text-align: center;
+    font-size: 50px;
+}
+#elemento1 h1{
+    margin: 0;
+    line-height: 200px;
+    text-align: center;
+    font-size: 80px;
+}
+#elemento2{
+    position: relative;
+    width: 180px;
+    height: 690px;
+    background-color: indianred;
+    font-size: 30px;
+    float: left;
+}
+#elemento3{
+    position: relative;
+    width: 1300px;
+    height: 690px;
+    background-color: grey;
+    font-size: 20px;
+    float: left;
+}
+
+#elemento4{
+    position: relative;
+    width: 230px;
+    height: 690px;
+    background-color: indianred;
+    float: left;
+}
+#slot1{
+    position: relative;
+    width: 210px;
+    height: 150px;
+    background-color: white;
+    left: 10px;
+    z-index: 2;
+}
+#slot2{
+    position: relative;
+    width: 210px;
+    height: 150px;
+    background-color: white;
+    margin-top: 10px;
+    left: 10px;
+    z-index: 2;
+}
+#rodape{
+    position: relative;
+    width: 1710px;
+    height: 53px;
+    clear: left;
+    font-size: 20px;
+    background-color: cornflowerblue;
+}
+
+.image{
+    position: absolute;
+    z-index: 2;
+    left: 1330px;
+    top: 730px;
+}
