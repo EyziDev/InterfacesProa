@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    position: relative;
+    width: 90%;
+    height: auto;
+    background-color: bisque;
+    margin: auto;
+    margin-top: 10px;
+}
+
+#cabecalho{
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background-color: greenyellow;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#cabecalho h1{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    font-size: 40px;
+    align-items: center;
+    top: 30px;
+}
+
+#esquerda{
+    position: relative;
+    width: 20%;
+    height: 655px;
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+    float: left;
+}
+#menuEsquerdo{
+    position: relative;
+    width: 90%;
+    height: 300px;
+    background-color: white;
+    left: 17px;
+}
+#publiEsquerda{
+    position: relative;
+    width: 90%;
+    height: 300px;
+    background-color: white;
+    left: 17px;
+    top: 20px;
+}
+
+#lado_direito{
+    position: relative;
+    width: 80%;
+    height: 655px;
+    background-color: rgb(89, 0, 172);
+    font-family: Arial, Helvetica, sans-serif;
+    float: left;
+}
+#artigo{
+    position: relative;
+    width: 98%;
+    height: 622px;
+    left: 15px;
+    margin-top: 15px;
+    background-color: white;
+}
+#artigo h1{
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background-color: aquamarine;
+    justify-content: center;
+    font-size: 30px;
+    align-items: center;
+}
+#tituloArt1{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background-color: aquamarine;
+    text-align: center;
+    font-size: 30px;
+}
+
+#rodape{
+    position: relative;
+    width: 100%;
+    height: 100px;
+    clear: left;
+    background-color: maroon;
+    color: white;
+    font-family: Arial;
+}
+
+#texto{
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background-color: salmon;
+    color: white;
+    margin-top: 15px;
+}
+
+#primeiraDiv{
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background-color: skyblue;
+    margin-top: 15px;
+}
